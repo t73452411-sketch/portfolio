@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#1A2442"/>
+      <stop offset="55%" stop-color="#0C101B"/>
+      <stop offset="100%" stop-color="#08090D"/>
+    </radialGradient>
+    <linearGradient id="limeBeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A6FF4D" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A6FF4D" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="blueBlock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B7CFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10131B" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="rgba(107,124,255,0.12)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bgGlow)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <!-- Distant Megacity Silhouette -->
+  <g opacity="0.35">
+    <rect x="80" y="140" width="90" height="320" fill="#10131B" stroke="rgba(255,255,255,0.1)"/>
+    <rect x="200" y="90" width="130" height="370" fill="#121726" stroke="rgba(107,124,255,0.2)"/>
+    <rect x="1280" y="110" width="120" height="350" fill="#10131B" stroke="rgba(255,255,255,0.1)"/>
+    <rect x="1430" y="170" width="80" height="290" fill="#121726" stroke="rgba(107,124,255,0.2)"/>
+  </g>
+
+  <!-- Isometric Tactical Platform Base -->
+  <g transform="translate(800, 480)">
+    <polygon points="0,-240 520,0 0,240 -520,0" fill="#0D111C" stroke="#6B7CFF" stroke-width="2" stroke-opacity="0.65"/>
+    <polygon points="0,-240 520,0 520,38 0,278" fill="#0A0D16" stroke="rgba(255,255,255,0.12)"/>
+    <polygon points="0,-240 -520,0 -520,38 0,278" fill="#080A12" stroke="rgba(255,255,255,0.12)"/>
+
+    <!-- Isometric Grid Lines -->
+    <g stroke="rgba(107,124,255,0.25)" stroke-width="1">
+      <line x1="-416" y1="-48" x2="104" y2="192"/>
+      <line x1="-312" y1="-96" x2="208" y2="144"/>
+      <line x1="-208" y1="-144" x2="312" y2="96"/>
+      <line x1="-104" y1="-192" x2="416" y2="48"/>
+      <line x1="416" y1="-48" x2="-104" y2="192"/>
+      <line x1="312" y1="-96" x2="-208" y2="144"/>
+      <line x1="208" y1="-144" x2="-312" y2="96"/>
+      <line x1="104" y1="-192" x2="-416" y2="48"/>
+    </g>
+
+    <!-- Elevated Cover Monoliths -->
+    <g transform="translate(-140, -60)">
+      <polygon points="0,-90 80,-53 0,-16 -80,-53" fill="#1E2746" stroke="#6B7CFF"/>
+      <polygon points="-80,-53 0,-16 0,60 -80,23" fill="url(#blueBlock)" stroke="rgba(255,255,255,0.15)"/>
+      <polygon points="80,-53 0,-16 0,60 80,23" fill="#12182B" stroke="rgba(255,255,255,0.15)"/>
+    </g>
+
+    <g transform="translate(150, -30)">
+      <polygon points="0,-120 70,-88 0,-56 -70,-88" fill="#232E4D" stroke="#A6FF4D"/>
+      <polygon points="-70,-88 0,-56 0,48 -70,16" fill="#141B2E" stroke="rgba(166,255,77,0.4)"/>
+      <polygon points="70,-88 0,-56 0,48 70,16" fill="#0F1422" stroke="rgba(255,255,255,0.14)"/>
+    </g>
+
+    <!-- Central Relay Spire -->
+    <g transform="translate(0, -10)">
+      <polygon points="0,-190 42,-170 0,-150 -42,-170" fill="#A6FF4D" fill-opacity="0.85"/>
+      <polygon points="-42,-170 0,-150 0,20 -42,0" fill="rgba(166,255,77,0.18)" stroke="#A6FF4D" stroke-opacity="0.7"/>
+      <polygon points="42,-170 0,-150 0,20 42,0" fill="rgba(107,124,255,0.22)" stroke="#6B7CFF" stroke-opacity="0.7"/>
+      <circle cx="0" cy="-215" r="28" stroke="#A6FF4D" stroke-width="1.5" stroke-dasharray="6 4"/>
+    </g>
+
+    <!-- Tactical Movement & Firing Arcs -->
+    <path d="M -280 20 Q -90 -90 120 -20" stroke="#A6FF4D" stroke-width="3" stroke-dasharray="10 6"/>
+    <path d="M -180 90 Q 10 10 250 -40" stroke="#6B7CFF" stroke-width="2.5"/>
+    <circle cx="-280" cy="20" r="10" fill="#A6FF4D"/>
+    <circle cx="-180" cy="90" r="9" fill="#6B7CFF"/>
+    <circle cx="250" cy="-40" r="12" fill="none" stroke="#FF5E7E" stroke-width="2.5"/>
+    <circle cx="250" cy="-40" r="4" fill="#FF5E7E"/>
+
+    <!-- Temporal Ghost Echo Marker -->
+    <circle cx="-60" cy="-45" r="16" stroke="#A6FF4D" stroke-opacity="0.55" stroke-dasharray="4 4"/>
+    <circle cx="-60" cy="-45" r="5" fill="#A6FF4D" fill-opacity="0.7"/>
+  </g>
+
+  <!-- Holographic Orbit Rings -->
+  <ellipse cx="800" cy="460" rx="640" ry="260" stroke="rgba(107,124,255,0.25)" stroke-width="1.5" stroke-dasharray="14 8"/>
+  <ellipse cx="800" cy="460" rx="710" ry="290" stroke="rgba(166,255,77,0.18)" stroke-width="1"/>
+
+  <!-- HUD Corner Brackets -->
+  <g stroke="rgba(255,255,255,0.35)" stroke-width="2">
+    <path d="M 48 88 L 48 48 L 88 48"/>
+    <path d="M 1512 48 L 1552 48 L 1552 88"/>
+    <path d="M 48 812 L 48 852 L 88 852"/>
+    <path d="M 1512 852 L 1552 852 L 1552 812"/>
+  </g>
+
+  <!-- Crisp Tactical Metadata -->
+  <text x="80" y="96" fill="#A6FF4D" font-family="monospace" font-size="16" letter-spacing="4">CHRONOS PROTOCOL // ORBITAL SECTOR 09</text>
+  <text x="80" y="122" fill="#8B909C" font-family="monospace" font-size="13" letter-spacing="2">DETERMINISTIC TIMELINE PROJECTION — GRID 14x14</text>
+</svg>

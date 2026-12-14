@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="shaft1" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#6B7CFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6B7CFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shaft2" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#A6FF4D" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#A6FF4D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#08090D"/>
+
+  <!-- Perspective Corridor Ceiling & Floor -->
+  <polygon points="0,0 1200,0 760,310 440,310" fill="#0D111A" stroke="rgba(255,255,255,0.08)"/>
+  <polygon points="0,900 1200,900 760,590 440,590" fill="#0B0E15" stroke="rgba(255,255,255,0.1)"/>
+  <polygon points="0,0 440,310 440,590 0,900" fill="#10141F" stroke="rgba(255,255,255,0.08)"/>
+  <polygon points="1200,0 760,310 760,590 1200,900" fill="#0E121C" stroke="rgba(255,255,255,0.08)"/>
+
+  <!-- Far Bulkhead Portal -->
+  <rect x="440" y="310" width="320" height="280" fill="#090B11" stroke="#6B7CFF" stroke-width="2"/>
+  <rect x="530" y="370" width="140" height="220" fill="#11182B" stroke="#A6FF4D" stroke-width="1.5"/>
+
+  <!-- Volumetric Light Shafts -->
+  <polygon points="220,0 360,0 590,820 330,820" fill="url(#shaft1)"/>
+  <polygon points="620,0 720,0 900,820 710,820" fill="url(#shaft2)"/>
+
+  <!-- Brutalist Structural Ribs -->
+  <path d="M 180 125 L 180 775 M 310 218 L 310 682 M 890 218 L 890 682 M 1020 125 L 1020 775" stroke="rgba(255,255,255,0.12)" stroke-width="4"/>
+
+  <!-- Floor Wet Reflection Streaks -->
+  <ellipse cx="600" cy="700" rx="180" ry="26" fill="rgba(107,124,255,0.16)"/>
+  <ellipse cx="600" cy="645" rx="95" ry="14" fill="rgba(166,255,77,0.18)"/>
+
+  <text x="64" y="68" fill="#6B7CFF" font-family="monospace" font-size="16" letter-spacing="3">LIGHTING STUDY // VOLUMETRIC FOG &amp; SILHOUETTE CONTRAST</text>
+  <text x="64" y="94" fill="#8B909C" font-family="monospace" font-size="12">GREYBOX CORRIDOR PASS — VALUE HIERARCHY TEST</text>
+</svg>
